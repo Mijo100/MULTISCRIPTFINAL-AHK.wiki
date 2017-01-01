@@ -1,4 +1,4 @@
-Welcome to the MULTISCRIPTFINAL-AHK 
+``Welcome to the MULTISCRIPTFINAL-AHK 
 
 ;AHK MultiScript Final
 ;Settings
